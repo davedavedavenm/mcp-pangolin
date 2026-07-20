@@ -206,9 +206,7 @@ impl PangolinService {
                 .read_only(false)
                 .destructive(false)
                 .idempotent(true),
-            HttpMethod::Post | HttpMethod::Patch => {
-                annotations.read_only(false).destructive(false)
-            }
+            HttpMethod::Post | HttpMethod::Patch => annotations.read_only(false).destructive(false),
         };
 
         Tool {
