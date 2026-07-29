@@ -2,6 +2,9 @@
 
 Rust MCP server that exposes the Pangolin Integration API as MCP tools.
 
+Read [DECISIONS.md](DECISIONS.md) before starting work — settled, closed
+questions. Check before proposing to change or redo something.
+
 ## Scope
 
 - Rust server code, OpenAPI/tool generation assets, tests, and docs for MCP Pangolin.
